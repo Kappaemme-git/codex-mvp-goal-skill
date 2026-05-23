@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Menu Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="editor-panel" aria-label="Menu editor">
+        <div class="brand-block">
+          <p class="eyebrow">Printable menu builder</p>
+          <h1>Restaurant Menu Generator</h1>
+          <p>
+            Build a clean menu draft for chefs and designers, then print it
+            from the browser.
+          </p>
+        </div>
+
+        <form id="menu-form" class="menu-form">
+          <div class="field-grid">
+            <label>
+              Restaurant
+              <input id="restaurant-name" type="text" value="Casa Verde" />
+            </label>
+            <label>
+              Menu subtitle
+              <input id="menu-subtitle" type="text" value="Spring dinner menu" />
+            </label>
+          </div>
+
+          <div class="field-grid">
+            <label>
+              Currency
+              <input id="currency" type="text" value="$" maxlength="4" />
+            </label>
+            <label>
+              Footer note
+              <input
+                id="footer-note"
+                type="text"
+                value="Please tell your server about allergies."
+              />
+            </label>
+          </div>
+
+          <div class="section-heading">
+            <h2>Categories and dishes</h2>
+            <button id="add-category" type="button">Add category</button>
+          </div>
+
+          <div id="category-list" class="category-list"></div>
+
+          <div class="actions">
+            <button id="reset-sample" type="button" class="secondary">
+              Reset sample
+            </button>
+            <button id="print-menu" type="button">Print menu</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="preview-panel" aria-label="Printable menu preview">
+        <article id="printable-menu" class="menu-page">
+          <header class="menu-header">
+            <p id="preview-subtitle" class="menu-subtitle"></p>
+            <h2 id="preview-restaurant"></h2>
+          </header>
+          <div id="preview-categories" class="preview-categories"></div>
+          <footer id="preview-footer" class="menu-footer"></footer>
+        </article>
+      </section>
+    </main>
+
+    <template id="category-template">
+      <section class="category-editor">
+        <div class="category-topline">
+          <label>
+            Category
+            <input class="category-name" type="text" />
+          </label>
+          <button type="button" class="remove-category secondary">Remove</button>
+        </div>
+        <div class="items"></div>
+        <button type="button" class="add-item secondary">Add dish</button>
+      </section>
+    </template>
+
+    <template id="item-template">
+      <div class="item-editor">
+        <label>
+          Dish
+          <input class="item-name" type="text" />
+        </label>
+        <label>
+          Description
+          <input class="item-description" type="text" />
+        </label>
+        <label>
+          Price
+          <input class="item-price" type="number" min="0" step="0.01" />
+        </label>
+        <button type="button" class="remove-item secondary" aria-label="Remove dish">
+          Remove
+        </button>
+      </div>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

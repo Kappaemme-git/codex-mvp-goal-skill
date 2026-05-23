@@ -1,0 +1,4 @@
+interface:
+  display_name: "GOAL MVP"
+  short_description: "Turn goals into buildable MVPs"
+  default_prompt: "Use $goal-mvp to turn this goal into a small buildable MVP and carry it through the five-step workflow."

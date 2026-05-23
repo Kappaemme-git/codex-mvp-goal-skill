@@ -1,0 +1,26 @@
+{
+  "name": "codex-goal-mvp-skill",
+  "version": "0.1.0",
+  "description": "Install the GOAL MVP Codex skill.",
+  "type": "commonjs",
+  "bin": {
+    "codex-goal-mvp-skill": "./bin/codex-goal-mvp-skill.js",
+    "goal-mvp-skill": "./bin/codex-goal-mvp-skill.js"
+  },
+  "files": [
+    "bin",
+    "skill",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node ./bin/codex-goal-mvp-skill.js --dry-run"
+  },
+  "keywords": [
+    "codex",
+    "skill",
+    "mvp",
+    "goal"
+  ],
+  "author": "",
+  "license": "MIT"
+}
